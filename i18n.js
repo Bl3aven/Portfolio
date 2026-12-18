@@ -38,9 +38,13 @@
     'intro.kicker': { fr: 'PORTFOLIO', en: 'PORTFOLIO' },
     'intro.name': { fr: 'TOURNAYRE MATHYS', en: 'MATHYS TOURNAYRE' },
     'intro.sub': { fr: 'Alternant & Apprenti Ingénieur ISEN<br>chez Oxeegen France', en: 'ISEN Engineering Apprentice<br>at Oxeegen France' },
-    'intro.enter': { fr: 'Accéder au Portfolio', en: 'Enter Portfolio' },
+    'intro.eyebrow': { fr: 'DevOps · Cloud · IA Engineer', en: 'DevOps · Cloud · AI Engineer' },
+    'intro.role': { fr: 'Alternant ingénieur — DevOps & Cloud', en: 'Engineering apprentice — DevOps & Cloud' },
+    'intro.tag.isen': { fr: 'Ingénieur ISEN', en: 'ISEN Engineer' },
+    'intro.tag.status': { fr: 'Ouvert aux opportunités', en: 'Open to opportunities' },
+    'intro.enter': { fr: 'Découvrir le portfolio', en: 'Discover the portfolio' },
+    'intro.auto': { fr: 'Ouverture automatique', en: 'Opening automatically' },
     'intro.hint': { fr: 'BIENVENUE • Clique pour entrer • PORTFOLIO', en: 'WELCOME • Click to enter • PORTFOLIO' },
-    'intro.typewriter': { fr: 'Alternant ingénieur — DevOps & Cloud', en: 'Engineering Apprentice — DevOps & Cloud' },
 
     // --- NAV ---
     'nav.profile': { fr: 'Profil', en: 'Profile' },
@@ -56,8 +60,19 @@
     // --- HERO ---
     'hero.title': { fr: 'DevOps, Cloud & <span>IA Engineer</span>', en: 'DevOps, Cloud & <span>AI Engineer</span>' },
     'hero.desc': { fr: 'Je conçois des plateformes modernes, automatisées et sécurisées pour les environnements cloud et professionnels.', en: 'I design modern, automated and secure platforms for cloud and enterprise environments.' },
-    'hero.cta': { fr: 'Explorer mes projets', en: 'Explore my projects' },
+    'hero.cta': { fr: 'Voir mes projets', en: 'View projects' },
     'hero.cv': { fr: 'Voir le CV →', en: 'View CV →' },
+    'hero.availability': { fr: 'Oxeegen France · ouvert aux échanges', en: 'Oxeegen France · open to conversations' },
+    'hero.panel.now': { fr: 'En ce moment', en: 'Currently' },
+    'hero.panel.role': { fr: 'Alternant ingénieur ISEN', en: 'ISEN engineering apprentice' },
+    'hero.panel.company': { fr: '@ Oxeegen France · Infrastructure & systèmes', en: '@ Oxeegen France · Infrastructure & systems' },
+    'hero.panel.focus': { fr: 'Focus', en: 'Focus' },
+    'hero.panel.method': { fr: 'Méthode', en: 'Method' },
+    'hero.panel.method.value': { fr: 'Automatiser · sécuriser · documenter', en: 'Automate · secure · document' },
+    'hero.panel.base': { fr: 'Base', en: 'Based' },
+    'hero.metric.experience': { fr: 'ans d’alternance', en: 'years apprenticeship' },
+    'hero.metric.certifications': { fr: 'certifications', en: 'certifications' },
+    'hero.metric.technologies': { fr: 'technologies', en: 'technologies' },
 
     // --- SKILLS MARQUEE ---
     'skillchip.security': { fr: 'Sécurité', en: 'Security' },
@@ -109,7 +124,7 @@
     'edu.isen.2': { fr: 'Approche projet, méthodes, qualité, industrialisation.', en: 'Project-based approach, methodologies, quality, industrialization.' },
 
     'edu.amu.title': { fr: 'Aix-Marseille Université — BUT Réseaux & Télécommunications', en: 'Aix-Marseille University — BUT Networks & Telecommunications' },
-    'edu.amu.meta': { fr: '2022 → 2025 (selon ton parcours)', en: '2022 → 2025' },
+    'edu.amu.meta': { fr: '2022 → 2025', en: '2022 → 2025' },
     'edu.amu.1': { fr: 'Réseaux, systèmes, télécoms, virtualisation, services et exploitation.', en: 'Networks, systems, telecoms, virtualization, services and operations.' },
     'edu.amu.2': { fr: 'Vie étudiante : Vice-Président du Conseil Étudiant (2023–2024) — leadership & organisation.', en: 'Student life: Vice-President of the Student Council (2023–2024) — leadership & organization.' },
 
@@ -198,6 +213,19 @@
     'profiles.github.title': { fr: 'GitHub — Bl3aven', en: 'GitHub — Bl3aven' },
     'profiles.github.link': { fr: 'Voir GitHub', en: 'View GitHub' },
     'profiles.github.loading': { fr: 'Chargement des projets publics GitHub...', en: 'Loading public GitHub projects...' },
+    'profiles.contrib.title': { fr: 'Contributions & merges', en: 'Contributions & merges' },
+    'profiles.contrib.loading': { fr: 'Chargement des contributions GitHub...', en: 'Loading GitHub contributions...' },
+    'profiles.contrib.empty': { fr: 'Aucune contribution GitHub pour le moment.', en: 'No GitHub contributions yet.' },
+    'profiles.contrib.merged': { fr: 'merges', en: 'merges' },
+    'profiles.contrib.open': { fr: 'ouvertes', en: 'open' },
+    'profiles.contrib.projects': { fr: 'projets externes', en: 'external projects' },
+    'profiles.contrib.upstream': { fr: 'Projet externe', en: 'External project' },
+    'profiles.contrib.own': { fr: 'Mes dépôts', en: 'My repositories' },
+    'profiles.contrib.more': { fr: 'autres pull requests', en: 'more pull requests' },
+    'profiles.contrib.cached': { fr: 'Données en cache — dernière synchro GitHub', en: 'Cached data — last GitHub sync' },
+    'profiles.contrib.state.merged': { fr: 'Merged', en: 'Merged' },
+    'profiles.contrib.state.open': { fr: 'Open', en: 'Open' },
+    'profiles.contrib.state.closed': { fr: 'Closed', en: 'Closed' },
     'profiles.linkedin.kicker': { fr: 'Profil pro', en: 'Professional Profile' },
     'profiles.linkedin.title': { fr: 'LinkedIn', en: 'LinkedIn' },
     'profiles.linkedin.link': { fr: 'Voir LinkedIn', en: 'View LinkedIn' },
@@ -375,9 +403,6 @@
 
   function applySelectorTranslations(){
     const textMap = [
-      ['.intro-kicker', 'intro.kicker'],
-      ['.modal-box h1', 'intro.name'],
-      ['.intro-hint', 'intro.hint'],
       ['.nav-left.nav-mobile.mobile-title', 'nav.portfolio'],
 
       ['.nav-left.nav-desktop a:nth-child(1), #mobileMenu a:nth-child(1)', 'nav.profile'],
@@ -507,11 +532,6 @@
     ];
 
     const htmlMap = [
-      ['.intro-sub', 'intro.sub'],
-      ['#enterBtn', {
-        fr: 'Accéder au Portfolio<span class="enter-glow" aria-hidden="true"></span>',
-        en: 'Enter Portfolio<span class="enter-glow" aria-hidden="true"></span>'
-      }],
       ['header .hero h1', 'hero.title'],
       ['#about .about-text', 'about.text'],
       ['#experience .timeline-item:nth-child(2) li:nth-child(1)', 'exp.itinsell.1']
@@ -520,7 +540,7 @@
     textMap.forEach(([selector, entry]) => setContent(selector, entry));
     htmlMap.forEach(([selector, entry]) => setContent(selector, entry, 'html'));
 
-    setContent('header .hero p', 'hero.desc');
+    setContent('.hero-copy > p', 'hero.desc');
     setContent('.hero-btn-primary', 'hero.cta');
     setContent('.hero-btn-ghost', 'hero.cv');
     setContent('.skillChip:nth-child(8), .skillChip:nth-child(16)', 'skillchip.security');
