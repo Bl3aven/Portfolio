@@ -89,6 +89,7 @@ base-uri 'self';">
 }
 </script>
 
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 /* ============================================================
    RESET & BASE — thème sombre épuré
@@ -764,6 +765,164 @@ header{min-height:min(920px,calc(var(--vh,1vh)*100));text-align:left}
   html{scroll-behavior:auto}
   *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
   section.reveal,.reveal-child{opacity:1!important;transform:none!important}
+}
+</style>
+<style id="refonte2026">
+/* ============================================================
+   REFONTE 2026 — couche de modernisation (identité préservée :
+   dark #0a0a0c, accent orange #ff8c42, Inter + JetBrains Mono)
+   ============================================================ */
+:root{
+  --surface-1:#101015;
+  --surface-2:#15151c;
+  --glass:rgba(255,255,255,.035);
+  --glass-strong:rgba(255,255,255,.06);
+  --hairline:rgba(255,255,255,.07);
+  --accent-hot:#ff7a18;
+  --accent-glow:rgba(255,140,66,.28);
+  --radius-lg:20px;
+  --font-display:'Space Grotesk','Inter',sans-serif;
+  --ease:cubic-bezier(.2,.7,.3,1);
+}
+html{scroll-behavior:smooth}
+body{
+  background:
+    radial-gradient(1100px 520px at 82% -8%, rgba(255,140,66,.07), transparent 60%),
+    radial-gradient(900px 500px at -10% 22%, rgba(126,183,255,.04), transparent 55%),
+    #0a0a0c;
+}
+::selection{background:rgba(255,140,66,.35);color:#fff}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+::-webkit-scrollbar{width:10px}
+::-webkit-scrollbar-track{background:#0c0c10}
+::-webkit-scrollbar-thumb{background:#26262e;border-radius:8px;border:2px solid #0c0c10}
+::-webkit-scrollbar-thumb:hover{background:var(--accent-hot)}
+*{scrollbar-width:thin;scrollbar-color:#26262e #0c0c10}
+
+/* ---------- Header / nav : verre + soulignement animé ---------- */
+header{
+  background:rgba(10,10,12,.68);
+  -webkit-backdrop-filter:blur(18px) saturate(1.5);
+  backdrop-filter:blur(18px) saturate(1.5);
+  border-bottom:1px solid var(--hairline);
+}
+.nav-inner a{position:relative;transition:color .2s var(--ease)}
+.nav-inner a::after{
+  content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;
+  background:linear-gradient(90deg,var(--accent),var(--accent-hot));
+  border-radius:2px;transform:scaleX(0);transform-origin:left;
+  transition:transform .28s var(--ease);
+}
+.nav-inner a:hover{color:#fff}
+.nav-inner a:hover::after{transform:scaleX(1)}
+.nav-logo{font-family:var(--font-display);letter-spacing:-.02em}
+.menu-btn,.mobile-menu a{transition:background .2s var(--ease),color .2s var(--ease)}
+
+/* ---------- Typographie display ---------- */
+h1{font-family:var(--font-display);letter-spacing:-.035em;line-height:1.04;font-weight:700}
+h2{font-family:var(--font-display);letter-spacing:-.02em;font-weight:600}
+.section-kicker{
+  font-family:'JetBrains Mono',monospace;
+  text-transform:uppercase;letter-spacing:.22em;font-size:.7rem;
+  color:var(--accent);display:inline-flex;align-items:center;gap:.6rem;
+}
+.section-kicker::before{
+  content:"";width:26px;height:2px;border-radius:2px;
+  background:linear-gradient(90deg,var(--accent),var(--accent-hot));
+}
+.section-subtitle{max-width:62ch}
+
+/* ---------- Boutons ---------- */
+.hero-btn-primary,.contact-btn-mail,.enter-btn{
+  background:linear-gradient(135deg,var(--accent) 0%,var(--accent-hot) 100%);
+  color:#160b02;font-weight:600;border:none;
+  box-shadow:0 6px 24px var(--accent-glow),inset 0 1px 0 rgba(255,255,255,.35);
+  transition:transform .22s var(--ease),box-shadow .22s var(--ease),filter .22s var(--ease);
+}
+.hero-btn-primary:hover,.contact-btn-mail:hover,.enter-btn:hover{
+  transform:translateY(-2px);filter:brightness(1.06);
+  box-shadow:0 10px 34px var(--accent-glow),inset 0 1px 0 rgba(255,255,255,.35);
+}
+.hero-btn-primary:active,.contact-btn-mail:active,.enter-btn:active{transform:translateY(0)}
+.hero-btn-ghost{
+  border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.02);
+  transition:border-color .22s var(--ease),background .22s var(--ease),transform .22s var(--ease);
+}
+.hero-btn-ghost:hover{border-color:var(--accent);background:rgba(255,140,66,.08);transform:translateY(-2px)}
+
+/* ---------- Panneau hero : verre + halo ---------- */
+.hero-panel{
+  background:linear-gradient(160deg,var(--glass-strong),var(--glass) 55%);
+  border:1px solid var(--hairline);
+  -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);
+  box-shadow:0 24px 80px rgba(0,0,0,.45),0 0 0 1px rgba(255,140,66,.06) inset;
+  position:relative;overflow:hidden;
+}
+.hero-panel::before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(420px 220px at 85% -10%,rgba(255,140,66,.14),transparent 65%);
+}
+.hero-panel-label{font-family:'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase}
+
+/* ---------- Cartes : élévation unifiée ---------- */
+.profile-card,.interest-card,.ai-card,.linkedin-static-card,.cv-box{
+  background:linear-gradient(165deg,rgba(255,255,255,.045),rgba(255,255,255,.018) 60%);
+  border:1px solid var(--hairline);
+  border-radius:var(--radius-lg);
+  transition:transform .26s var(--ease),border-color .26s var(--ease),box-shadow .26s var(--ease);
+}
+.profile-card:hover,.interest-card:hover,.ai-card:hover,.linkedin-static-card:hover{
+  transform:translateY(-5px);
+  border-color:rgba(255,140,66,.4);
+  box-shadow:0 18px 50px rgba(0,0,0,.5),0 6px 28px rgba(255,140,66,.1);
+}
+.ai-kicker{font-family:'JetBrains Mono',monospace;letter-spacing:.16em;text-transform:uppercase}
+.ai-tags span,.skillChip{border-radius:999px}
+
+/* ---------- Timeline ---------- */
+.timeline{position:relative}
+.timeline::before{
+  background:linear-gradient(180deg,var(--accent),rgba(255,140,66,.05)) !important;
+}
+.timeline-item{position:relative}
+.timeline-meta{font-family:'JetBrains Mono',monospace;letter-spacing:.06em}
+
+/* ---------- Projets ---------- */
+.project-card-action{
+  border-radius:999px;border:1px solid rgba(255,255,255,.14);
+  transition:border-color .2s var(--ease),background .2s var(--ease);
+}
+.project-card-action:hover{border-color:var(--accent);background:rgba(255,140,66,.1)}
+.project-kicker{font-family:'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase}
+
+/* ---------- Contact ---------- */
+.contact-btn{border-radius:999px;transition:transform .2s var(--ease),box-shadow .2s var(--ease),border-color .2s var(--ease)}
+.contact-btn-li:hover{transform:translateY(-2px);border-color:#0a66c2}
+
+/* ---------- Footer ---------- */
+footer{border-top:1px solid var(--hairline);position:relative}
+footer::before{
+  content:"";position:absolute;top:-1px;left:0;width:180px;height:1px;
+  background:linear-gradient(90deg,var(--accent),transparent);
+}
+.footer-copy{letter-spacing:.02em}
+
+/* ---------- Reveal : respiration + stagger ---------- */
+.reveal{transition-duration:.7s !important;transition-timing-function:var(--ease) !important}
+.profile-grid.reveal-child>.profile-card:nth-child(2),
+.interest-grid.reveal-child>.interest-card:nth-child(2),
+.ai-grid.reveal-child>.ai-card:nth-child(2),
+.project-grid.reveal-child>.project-card:nth-child(2){transition-delay:.08s}
+.profile-grid.reveal-child>.profile-card:nth-child(3),
+.interest-grid.reveal-child>.interest-card:nth-child(3),
+.ai-grid.reveal-child>.ai-card:nth-child(3),
+.project-grid.reveal-child>.project-card:nth-child(3){transition-delay:.16s}
+
+/* ---------- Accessibilité mouvement ---------- */
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important}
+  .profile-card:hover,.interest-card:hover,.ai-card:hover,.hero-btn-primary:hover,.hero-btn-ghost:hover{transform:none}
 }
 </style>
 </head>
